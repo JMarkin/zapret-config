@@ -19,11 +19,11 @@
     "dlc": {
       "flake": false,
       "locked": {
-        "lastModified": 1797738081,
-        "narHash": "sha256-8ykvt0Xb6MAw2OdHRe5NwDW+FjzsRd/F91x4ZtwvKJI=",
+        "lastModified": 1798195384,
+        "narHash": "sha256-GQ+84JKV13UZD329jUztXnwGaQdIgXXpjmaUnlhj7TA=",
         "owner": "v2fly",
         "repo": "domain-list-community",
-        "rev": "08ecad90dcffe9a145fcf785c3b4191af4e7679f",
+        "rev": "2c22408bf551d648cad456c14499ca7a508e8952",
         "type": "github"
       },
       "original": {
@@ -52,11 +52,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
